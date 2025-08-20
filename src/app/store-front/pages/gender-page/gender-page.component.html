@@ -1,0 +1,7 @@
+<h1 class="text-3xl font-bold font-monsterat">Productos para
+  <span class="text-accent">{{gender() | i18nSelect: translateGender}}</span>
+</h1>
+<h2 class="text-xl mb-5">Para todos los gustos</h2>
+<app-pagination [pages]="genderResource.value()?.pages ?? 0" [currentPage]="paginationService.currentPage()"/>
+<products-list [products]="genderResource"/>
+

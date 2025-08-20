@@ -1,0 +1,13 @@
+<div class="join flex justify-center items-center mb-5">
+  @for (page of getPagesArray(); track page) {
+    <button
+      [routerLink]="[]"
+      [queryParams]="{page}"
+      class="join-item btn"
+      [class.btn-primary]="page === activePage()"
+      (click)="activePage.set(page)"
+    >
+      {{ page }}
+    </button>
+  }
+</div>

@@ -1,0 +1,14 @@
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
+  @if(products().hasValue()){
+    @for (product of products().value()?.products; track $index) {
+      <product-card [product]="product"/>
+    }@empty {
+      <p class="text-center text-gray-500 col-span-full mt-10">No hay productos disponibles</p>
+    }
+  }
+</div>
+@if(products().isLoading()){
+  <div class="flex justify-center items-center h-64">
+    <span class="loading  loading-spinner loading-xl"></span>
+  </div>
+}
