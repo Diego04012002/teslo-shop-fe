@@ -10,11 +10,13 @@ export const authRoutes:Routes = [
     children:[
       {
         path:"login",
-        component:LoginPageComponent
+        component:LoginPageComponent,
+        title:"Login"
       },
       {
         path:"register",
-        component:RegisterPageComponent
+        component:RegisterPageComponent,
+        title:"Register"
       },
       {
         path:"**",

@@ -12,15 +12,18 @@ export const storeFrontRoutes:Routes=[
     children:[
       {
         path:'',
-        component:HomePageComponent
+        component:HomePageComponent,
+        title:"Inicio | Teslo Shop"
       },
       {
         path:'gender/:gender',
-        component:GenderPageComponent
+        component:GenderPageComponent,
+        title:"Productos | Teslo Shop"
       },
       {
         path:"product/:idSlug",
-        component:ProductPageComponent
+        component:ProductPageComponent,
+        title:"Producto | Teslo Shop"
       },
       {
         path:'**',

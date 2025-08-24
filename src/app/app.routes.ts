@@ -1,13 +1,19 @@
 import { Routes } from '@angular/router';
+import { IsAdminGuard } from '@auth/guards/id-admin.guard';
+import { NotAuthGuard } from '@auth/guards/not-auth.guard';
 
 export const routes: Routes = [
   {
     path:"auth",
     loadChildren: () => import('./auth/auth.routes'),
-    //TODO guards
+    canMatch:[NotAuthGuard]
+  },
+  {
+    path: 'admin',
+    loadChildren: () => import('./admin-dashboard/admin-dashboard.routes')
   },
   {
     path: '',
-    loadChildren: () => import('./store-front/store-front.routes').then(m => m.default)
+    loadChildren: () => import('./store-front/store-front.routes')
   },
 ];

@@ -1,0 +1,16 @@
+<h1 class="text-2xl font-bold mb-4">
+  Listado de productos
+</h1>
+
+<h3 class="text-lg">Total productos
+  <span class="text-accent">{{productsResosource.value()?.count ?? 0}}</span>
+</h3>
+<div class="divider"></div>
+
+<div class="flex gap-2 items-center h-20 mb-5">
+  <app-pagination [pages]="productsResosource.value()?.pages ?? 0" [currentPage]="paginationService.currentPage()" [currentLimit]="paginationService.currentLimit()"></app-pagination>
+  <div class="flex-1"></div>
+  <button class="btn btn-primary mr-5" routerLink="/admin/product/new">Nuevo producto</button>
+</div>
+
+<product-table [products]="productsResosource.value()?.products ?? []"/>

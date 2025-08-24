@@ -1,3 +1,6 @@
+<h1 class="text-2xl font-monsterat font-bold text-secondary text-center mb-6">
+  Login
+</h1>
 <form
   class="flex flex-col gap-2 mt-2"
   [formGroup]="loginForm"
@@ -50,24 +53,31 @@
   <button class="btn btn-secondary" type="submit">Login</button>
   <p class="text-slate-700">
     ¿No tienes cuenta?
-    <a routerLink="/auth/register" class="text-secondary">Crea una aqui</a>
+    <a
+      routerLink="/auth/register"
+      class="text-secondary underline cursor-pointer"
+      >Crea una aqui</a
+    >
   </p>
 </form>
 @if(hasError()){
-  <div role="alert" class="alert alert-error animate-fadeIn fixed bottom-5 right-5 w-52">
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      class="h-6 w-6 shrink-0 stroke-current"
-      fill="none"
-      viewBox="0 0 24 24"
-    >
-      <path
-        stroke-linecap="round"
-        stroke-linejoin="round"
-        stroke-width="2"
-        d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z"
-      />
-    </svg>
-    <span class="text-xs">Porfavor verifique la informacion</span>
-  </div>
+<div
+  role="alert"
+  class="alert alert-error animate-fadeIn fixed bottom-5 right-5 w-52"
+>
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    class="h-6 w-6 shrink-0 stroke-current"
+    fill="none"
+    viewBox="0 0 24 24"
+  >
+    <path
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      stroke-width="2"
+      d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z"
+    />
+  </svg>
+  <span class="text-xs">Porfavor verifique la informacion</span>
+</div>
 }
